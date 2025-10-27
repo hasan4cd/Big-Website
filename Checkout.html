@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mantu - eCommerce HTML Template Preview - Theme Forest</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="one">
+    <div><img class="two" src="./Images/logo-envatomarket.svg" alt=""></div>
+    <div><button class="three">Buy now</button></div>
+  </div>
+  <nav>
+    <div class="logo"><img class="logo" src="./Images/logo (1).png" alt=""></div>
+
+    <div class="right-side">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <li>
+          <a href="#">Categories ▾</a>
+          <ul class="dropdown">
+            <li><a href="shop-right.html">Shop Right Sidebar</a></li>
+            <li><a href="banner-right.html">Banner Right Sidebar</a></li>
+            <li><a href="shop-full.html">Shop Full Width</a></li>
+            <li><a href="banner-full.html">Banner Full Width</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#">Products ▾</a>
+          <ul class="dropdown">
+            <li><a href="Product-Detail.html">Product Detail</a></li>
+            <li><a href="Product-full.html">Product Full Width</a></li>
+            <li><a href="Product-accordion.html">Product Accordion</a></li>
+            <li><a href="Accordion.full.html">Accordion Full Width</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#">Pages ▾</a>
+          <ul class="dropdown">
+            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="Contact.html">Contact Us</a></li>
+            <li><a href="Cart.html">Cart</a></li>
+            <li><a href="Checkout.html">Checkout</a></li>
+            <li><a href="Compare.html">Compare</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-heart"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+      </div>
+    </div>
+  </nav>
+  <button class="open-btn" onclick="openNav()">☰</button>
+
+  <div id="mySidenav" class="side-navbar">
+    <span class="close-btn" onclick="closeNav()">&times;</span>
+    <a href="Clothes.html">Clothes</a>
+    <a href="Shoes.html">Shoes</a>
+    <a href="Glasses.html">Glasses</a>
+    <a href="Bags.html">Bags</a>
+    <a href="Hat.html">Hat</a>
+    <a href="Makeup.html">Makeup</a>
+    <a href="Cosmetics.html">Cosmetics</a>
+    <a href="Cake.html">Cake</a>
+    <a href="Bread.html">Bread</a>
+    <a href="Tuber.html">Tuber Root</a>
+    <a href="Tomato.html">Tomato</a>
+    <a href="Lemon.html">Lemon</a>
+    <a href="Avocado.html">Avocado</a>
+    <a href="Strawberry.html">Strawberry</a>
+    <a href="Cherry.html">Cherry</a>
+    <a href="Lychee.html">Lychee</a>
+  </div>
+  <div class="twentyfive">
+    <div class="twentysix">
+      <span class="twentyseven">Checkout Page</span>
+      <span class="twentyeight"><a class="twentynine" href="index.html">Home</a> Checkout Page</span>
+    </div>
+  </div>
+  <div class="ninetyfour">
+    <div class="ninetyfive">
+      <h4>New Customer</h4>
+      <p class="ninetyseven">Checkout Options</p>
+      <form>
+        <input class="ninetyeight" type="radio" name="account" value="regiter"> Register Account
+        <input class="always" type="radio" name="account" value="guest"> Guest Account
+      </form>
+      <p class="ninetynine">By creating an account you will be able to shop faster, be up to<br>date on an order's
+        status, and keep track of the orders you have<br>previously made</p>
+      <button class="hundred"><a class="hundred" href="#">Continue</a></button>
+      <h4 class="onehundred">Returning Customer</h4>
+      <form>
+        <label class="oneone">Email Address<br>
+          <input class="twotwo" type="email" placeholder="Enter your email address" required>
+        </label><br>
+        <label class="threetree">Password<br>
+          <input class="twotwo" type="password" placeholder="Enter your password" required>
+        </label><br>
+        <button class="fork" type="submit">Login</button>
+        <a class="play" href="#">Forgot Password?</a>
+      </form>
+    </div>
+    <div class="ninetysix">
+      <h4>Summary</h4>
+      <p class="door">Sub-Total<span class="bell">$295.00</span></p>
+      <p class="door">Sub-Total<span class="hand">$80.00</span></p>
+      <p class="door">Sub-Total<span class="went">Apply Coupan</span></p>
+      <hr>
+      <p class="door">Total Amount<span class="down">$375.00</span></p>
+      <div class="card mb-3" style="max-width: 540px; max-height: 100px;">
+        <div class="row g-0 overflow-hidden">
+          <div class="col-md-4">
+            <img src="./Images/t-shirt.png" class="img-fluid rounded-start h-50 mt-2" alt="...">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title overflow-hidden">Men's Fit T-Shirts</h5>
+              <p class="card-text">22.3</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card mb-3" style="max-width: 540px; max-height: 100px;">
+        <div class="row g-0 overflow-hidden">
+          <div class="col-md-4">
+            <img src="./Images/ring.png" class="img-fluid rounded-start h-50 mt-3" alt="...">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title overflow-hidden">White Gold Plated Princess</h5>
+              <p class="card-text">22.3</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sixsix">
+    <div class="classthirteen">
+       <h4>Billing Details</h4>
+      <p class="ninetyseven">Checkout Options</p>
+      <form>
+        <input class="ninetyeight" type="radio" name="address" value="existing"> I want to use an existing address
+        <input class="always" type="radio" name="address" value="new"> I want to use new address<br>
+        <label class="classtwo">First Name*<br>
+          <input class="classthree" type="text" placeholder="Enter your first name">
+        </label>
+        <label class="classfour">Last Name*<br>
+          <input class="classthree" type="text" placeholder="Enter your last name">
+        </label><br>
+        <label class="classfive">Address<br>
+          <input class="twotwo" type="text" placeholder="Address Line 1">
+        </label><br>
+        <label class="classfive">City *<br>
+          <select class="classthree">
+            <option value="City">City</option>
+            <option value="City 1">City 1</option>
+            <option value="City 2">City 2</option>
+            <option value="City 3">City 3</option>
+            <option value="City 4">City 4</option>
+            <option value="City 5">City 5</option>
+          </select>
+        </label>
+        <label class="classfour">Post Code<br>
+          <input class="classthree" type="text" placeholder="Post Code">
+        </label><br>
+        <label class="classfive">Country *<br>
+          <select class="classthree">
+            <option value="Country">Country</option>
+            <option value="Country 1">Country 1</option>
+            <option value="Country 2">Country 2</option>
+            <option value="Country 3">Country 3</option>
+            <option value="Country 4">Country 4</option>
+            <option value="Country 5">Country 5</option>
+          </select>
+        </label>
+        <label class="classfour">Region State<br>
+          <select class="classthree">
+            <option value="Region/State">Region/State</option>
+            <option value="Region/State 1">Region/State 1</option>
+            <option value="Region/State 2">Region/State 2</option>
+            <option value="Region/State 3">Region/State 3</option>
+            <option value="Region/State 4">Region/State 4</option>
+            <option value="Region/State 5">Region/State 5</option>
+          </select>
+        </label>
+      </form>
+    </div>
+    <div class="over">
+      <h4>Payment Method</h4>
+      <p class="classsix">Please select the preferred payment method to<br> use on this order.</p>
+      <form>
+        <input type="radio"> Cash On Delivery<br>
+        <label class="classten">Add extra note<br>
+          <textarea class="classeleven" placeholder="Comments"></textarea><br>
+          <input class="classtwelve" type="checkbox"> I have agree with Terms & Conditions.
+        </label>
+      </form>
+    </div>
+  </div>
+  <div class="even">
+    <h4>Delivery Method</h4>
+    <p class="classsix">Please select the preferred shipping method to<br> use on this order.</p>
+    <p class="classseven">Free Shipping<span class="classeight">Flat Rate</span></p>
+    <form>
+      <input type="radio" name="price" value="old"> Rate - $0.00
+      <input class="classnine" type="radio" name="price" value="special"> Rate - $5.00
+    </form>
+  </div>
+  <div class="again">
+    <h4>Payment Method</h4>
+    <img src="./Images/payment.png" alt="">
+  </div>
+  <div class="classfourteen">
+    <a class="classfifteen" href="Checkout.html">Place Order</a>
+  </div>
+  <footer>
+        <div class="fourtytwo">
+            <img class="zero" src="./Images/logo-dark.png" alt="">
+            <p class="fourtyfour">The Mantu is the biggest market of<br>grocery products. Get your daily<br>needs from
+                our store.</p>
+            <button class="fourtyfive"><i class="fa-brands fa-google-play fourtyseven"></i><span class="fourtyeight">GET
+                    IT ON</span><span class="fourtynine">Google Play</span></button><br>
+            <button class="fourtysix"><i class="fa-brands fa-apple fourtyseven"></i><span class="fourtyeight">DOWNLOAD
+                    ON</span><span class="fifty">App Store</span></button>
+        </div>
+        <div class="fourtythree">
+            <p class="fiftyone">Category</p>
+            <a class="fiftyseven" href="Clothes.html">Fashion</a><br>
+            <a class="fiftysix" href="Cosmetics.html">Cosmetics</a><br>
+            <a class="fiftysix" href="Bags.html">Bags & Purse</a><br>
+            <a class="fiftysix" href="Shoes.html">Shoes</a><br>
+            <a class="fiftysix" href="Glasses.html">Belts</a><br>
+            <a class="fiftysix" href="shop-right.html">Perfumes</a>
+        </div>
+        <div class="fourtythree">
+            <p class="fiftyone">Company</p>
+            <a class="fiftyseven" href="About.html">About Us</a><br>
+            <a class="fiftysix" href="#">Delivery</a><br>
+            <a class="fiftysix" href="FAQ.html">Legal Notice</a><br>
+            <a class="fiftysix" href="#">Terms of use</a><br>
+            <a class="fiftysix" href="Checkout.html">Secure payment</a><br>
+            <a class="fiftysix" href="Contact.html">Contact Us</a>
+        </div>
+        <div class="fourtythree">
+            <p class="fiftyone">Account</p>
+            <a class="fiftyseven" href="login.html">Sign In</a><br>
+            <a class="fiftysix" href="Cart.html">View Cart</a><br>
+            <a class="fiftysix" href="FAQ.html">Return Policy</a><br>
+            <a class="fiftysix" href="shop-right.html">Become a Vendor</a><br>
+            <a class="fiftysix" href="Product-Detail.html">Affiliate Program</a><br>
+            <a class="fiftysix" href="Checkout.html">Payments</a>
+
+        </div>
+        <div class="fourtytwo">
+            <p class="fiftyone">Contact</p>
+            <p class="fiftytwo"><i class="fa-solid fa-location-dot"></i> 1234 Elm Street Springfield Avenue,<br>Brooklyn den, IL 62704 USA.</p>
+            <p class="fiftythree"><i class="fa-brands fa-whatsapp"></i> +00 9876543210</p>
+            <p class="fiftyfour"><i class="fa-regular fa-envelope"></i> example@email.com</p>
+            <button class="fiftyfive"><i class="fa-brands fa-facebook-f"></i></button>
+            <button class="fiftyfive"><i class="fa-brands fa-twitter"></i></button>
+            <button class="fiftyfive"><i class="fa-brands fa-linkedin-in"></i></button>
+            <button class="fiftyfive"><i class="fa-brands fa-instagram"></i></button>
+        </div>
+    </footer>
+    <div class="fiftyeight">
+        <div class="fiftynine">Copyright &copy; 2025 <a class="sixty" href="index.html">The Mantu</a> all rights reserved.</div>
+        <div><img src="./Images/payment.png" alt=""></div>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>

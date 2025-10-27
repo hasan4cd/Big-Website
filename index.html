@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mantu - eCommerce HTML Template Preview - Theme Forest</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="one">
+    <div><img class="two" src="./Images/logo-envatomarket.svg" alt=""></div>
+    <div><button class="three">Buy now</button></div>
+  </div>
+  <nav>
+    <div class="logo"><img class="logo" src="./Images/logo (1).png" alt=""></div>
+
+    <div class="right-side">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+
+        <li>
+          <a href="#">Categories ▾</a>
+          <ul class="dropdown">
+            <li><a href="shop-right.html">Shop Right Sidebar</a></li>
+            <li><a href="banner-right.html">Banner Right Sidebar</a></li>
+            <li><a href="shop-full.html">Shop Full Width</a></li>
+            <li><a href="banner-full.html">Banner Full Width</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#">Products ▾</a>
+          <ul class="dropdown">
+            <li><a href="Product-Detail.html">Product Detail</a></li>
+            <li><a href="Product-full.html">Product Full Width</a></li>
+            <li><a href="Product-accordion.html">Product Accordion</a></li>
+            <li><a href="Accordion.full.html">Accordion Full Width</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#">Pages ▾</a>
+          <ul class="dropdown">
+            <li><a href="Blog.html">Blog</a></li>
+            <li><a href="About.html">About Us</a></li>
+            <li><a href="Contact.html">Contact Us</a></li>
+            <li><a href="Cart.html">Cart</a></li>
+            <li><a href="Checkout.html">Checkout</a></li>
+            <li><a href="Compare.html">Compare</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+            <li><a href="login.html">Login</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="icons">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-heart"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+      </div>
+    </div>
+  </nav>
+  <button class="open-btn" onclick="openNav()">☰</button>
+
+  <div id="mySidenav" class="side-navbar">
+    <span class="close-btn" onclick="closeNav()">&times;</span>
+    <a href="Clothes.html">Clothes</a>
+    <a href="Shoes.html">Shoes</a>
+    <a href="Glasses.html">Glasses</a>
+    <a href="Bags.html">Bags</a>
+    <a href="Hat.html">Hat</a>
+    <a href="Makeup.html">Makeup</a>
+    <a href="Cosmetics.html">Cosmetics</a>
+    <a href="Cake.html">Cake</a>
+    <a href="Bread.html">Bread</a>
+    <a href="Tuber.html">Tuber Root</a>
+    <a href="Tomato.html">Tomato</a>
+    <a href="Lemon.html">Lemon</a>
+    <a href="Avocado.html">Avocado</a>
+    <a href="Strawberry.html">Strawberry</a>
+    <a href="Cherry.html">Cherry</a>
+    <a href="Lychee.html">Lychee</a>
+  </div>
+  <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner sixtyseven">
+      <div class="carousel-item active">
+        <img src="./Images/image-real.avif" class="d-block w-100 sixtysix" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./Images/ca3589ef-0.avif" class="d-block w-100 sixtysix" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./Images/01_Wavee_preview.avif" class="d-block w-100 sixtysix" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./Images/local-image-1.avif" class="d-block w-100 sixtysix" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev sixtyeight" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="false"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next sixtynine" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="false"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+    <div class="container-xxl">
+      <div id="products" class="d-flex justify-content-evenly h-25 flex-wrap gap-4">
+
+      </div>
+    </div>
+    <footer class="seventy">
+        <div class="fourtytwo">
+            <img class="zero" src="./Images/logo-dark.png" alt="">
+            <p class="fourtyfour">The Mantu is the biggest market of<br>grocery products. Get your daily<br>needs from
+                our store.</p>
+            <button class="fourtyfive"><i class="fa-brands fa-google-play fourtyseven"></i><span class="fourtyeight">GET
+                    IT ON</span><span class="fourtynine">Google Play</span></button><br>
+            <button class="fourtysix"><i class="fa-brands fa-apple fourtyseven"></i><span class="fourtyeight">DOWNLOAD
+                    ON</span><span class="fifty">App Store</span></button>
+        </div>
+        <div class="fourtythree">
+            <p class="fiftyone">Category</p>
+            <a class="fiftyseven" href="Clothes.html">Fashion</a><br>
+            <a class="fiftysix" href="Cosmetics.html">Cosmetics</a><br>
+            <a class="fiftysix" href="Bags.html">Bags & Purse</a><br>
+            <a class="fiftysix" href="Shoes.html">Shoes</a><br>
+            <a class="fiftysix" href="Glasses.html">Belts</a><br>
+            <a class="fiftysix" href="shop-right.html">Perfumes</a>
+        </div>
+        <div class="fourtythree">
+            <p class="fiftyone">Company</p>
+            <a class="fiftyseven" href="About.html">About Us</a><br>
+            <a class="fiftysix" href="#">Delivery</a><br>
+            <a class="fiftysix" href="FAQ.html">Legal Notice</a><br>
+            <a class="fiftysix" href="#">Terms of use</a><br>
+            <a class="fiftysix" href="Checkout.html">Secure payment</a><br>
+            <a class="fiftysix" href="Contact.html">Contact Us</a>
+        </div>
+        <div class="fourtythree">
+            <p class="fiftyone">Account</p>
+            <a class="fiftyseven" href="login.html">Sign In</a><br>
+            <a class="fiftysix" href="Cart.html">View Cart</a><br>
+            <a class="fiftysix" href="FAQ.html">Return Policy</a><br>
+            <a class="fiftysix" href="shop-right.html">Become a Vendor</a><br>
+            <a class="fiftysix" href="Product-Detail.html">Affiliate Program</a><br>
+            <a class="fiftysix" href="Checkout.html">Payments</a>
+
+        </div>
+        <div class="fourtytwo">
+            <p class="fiftyone">Contact</p>
+            <p class="fiftytwo"><i class="fa-solid fa-location-dot"></i> 1234 Elm Street Springfield Avenue,<br>Brooklyn den, IL 62704 USA.</p>
+            <p class="fiftythree"><i class="fa-brands fa-whatsapp"></i> +00 9876543210</p>
+            <p class="fiftyfour"><i class="fa-regular fa-envelope"></i> example@email.com</p>
+            <button class="fiftyfive"><i class="fa-brands fa-facebook-f"></i></button>
+            <button class="fiftyfive"><i class="fa-brands fa-twitter"></i></button>
+            <button class="fiftyfive"><i class="fa-brands fa-linkedin-in"></i></button>
+            <button class="fiftyfive"><i class="fa-brands fa-instagram"></i></button>
+        </div>
+    </footer>
+    <div class="fiftyeight">
+        <div class="fiftynine">Copyright &copy; 2025 <a class="sixty" href="index.html">The Mantu</a> all rights reserved.</div>
+        <div><img src="./Images/payment.png" alt=""></div>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
